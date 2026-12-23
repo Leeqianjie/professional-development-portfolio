@@ -1,4 +1,17 @@
+<div align="center">
 
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=My%20Portfolio&fontSize=50&fontColor=FFFFFF&fontAlignY=40&desc=Computer%20Science%20%7C%20Networks%20%26%20Security&descSize=16&descAlignY=60&descColor=BFDBFE" width="100%">
+
+  <h2>Welcome to My GitHub Portfolio!</h2>
+
+  <p>
+    Computer Science Student (Networks & Security)<br>
+    Universiti Teknologi Malaysia (UTM)
+  </p>
+
+</div>
+
+---
 <div align="center">
 
 # 👋 Hello, I'm Lee Qian Jie!
